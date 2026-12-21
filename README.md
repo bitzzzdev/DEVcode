@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved
+
+This repository has been moved to the **bitzzdev organization**.
+
+**New location:** https://github.com/bitzzdev/DEVcode
+
+Please use the organization repository for all future work. This personal repository is kept for reference only.
+
+---
+
+
 <p align="center">
   <b>DEVcode</b>
 </p>
